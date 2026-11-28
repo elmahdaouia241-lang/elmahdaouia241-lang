@@ -96,6 +96,10 @@ I have hands-on experience in **enterprise system administration, networking and
 - 🔐 Cybersecurity: network defense, IDS/IPS, hardening
 - 🖥️ Systems &amp; network administration
 
+## 📫 Contact
+
+- LinkedIn: [Aicha El Mahdaoui](https://www.linkedin.com/in/aicha-elmahdaoui-288042365)
+
 ---
 
 <p align="center">📍 Sidi Bennour, Morocco</p>
