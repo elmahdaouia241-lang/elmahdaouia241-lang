@@ -23,7 +23,7 @@ I have hands-on experience in **enterprise system administration, networking and
 
 ## 💼 Experience
 
-### IT Intern — UNIN IT SERVICES *(2 months)*
+### IT Intern — Union IT Services (UITS) *(2 months)*
 - Deployed and configured enterprise services: **DNS (BIND9)**, **DHCP**, **Proxy (Squid)**, **Mail (SMTP & IMAP)**, **Web (Nginx)**, **NTP (Chrony)**
 - Implemented firewall security with **UFW** and integrated an intrusion detection system with **Suricata**
 - Monitored infrastructure with **Zabbix** and **Grafana**
